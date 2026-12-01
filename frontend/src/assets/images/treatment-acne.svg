@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bgGradAcne" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A192F"/>
+      <stop offset="1" stop-color="#11334E"/>
+    </linearGradient>
+    <linearGradient id="clearingGlow" x1="200" y1="200" x2="450" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14B8A6" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#0284C7" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="20" fill="url(#bgGradAcne)"/>
+  
+  <!-- Cellular / Skin Barrier Health Representation -->
+  <g transform="translate(100, 80)">
+    <circle cx="200" cy="140" r="120" fill="url(#clearingGlow)"/>
+    
+    <!-- Micro-cellular Hexagons -->
+    <polygon points="120,80 150,65 180,80 180,110 150,125 120,110" fill="#132B45" stroke="#14B8A6" stroke-width="1.5"/>
+    <polygon points="190,80 220,65 250,80 250,110 220,125 190,110" fill="#163454" stroke="#2DD4BF" stroke-width="2"/>
+    <polygon points="260,80 290,65 320,80 320,110 290,125 260,110" fill="#132B45" stroke="#14B8A6" stroke-width="1.5"/>
+    
+    <polygon points="155,130 185,115 215,130 215,160 185,175 155,160" fill="#1A3F64" stroke="#5EEAD4" stroke-width="2"/>
+    <polygon points="225,130 255,115 285,130 285,160 255,175 225,160" fill="#1A3F64" stroke="#5EEAD4" stroke-width="2"/>
+
+    <polygon points="190,180 220,165 250,180 250,210 220,225 190,210" fill="#132B45" stroke="#14B8A6" stroke-width="1.5"/>
+
+    <!-- Purity / Healing Shield Symbol -->
+    <path d="M220 110 C250 110 270 130 270 160 C270 200 220 230 220 230 C220 230 170 200 170 160 C170 130 190 110 220 110 Z" fill="#0D9488" fill-opacity="0.3" stroke="#2DD4BF" stroke-width="2"/>
+    <path d="M208 160 L216 168 L232 152" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Treatment Badge -->
+  <rect x="40" y="40" width="200" height="34" rx="8" fill="#0D9488" fill-opacity="0.25" stroke="#14B8A6" stroke-width="1"/>
+  <text x="52" y="62" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#2DD4BF" letter-spacing="1">ACNE &amp; ROSACEA</text>
+</svg>

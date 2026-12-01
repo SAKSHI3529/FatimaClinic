@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A192F"/>
+      <stop offset="0.5" stop-color="#0F2137"/>
+      <stop offset="1" stop-color="#06111E"/>
+    </linearGradient>
+    <linearGradient id="tealGlow" x1="200" y1="200" x2="600" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14B8A6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#0D9488" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="laserGrad" x1="400" y1="200" x2="400" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="900" rx="28" fill="url(#bgGrad)"/>
+  <circle cx="420" cy="450" r="340" fill="url(#tealGlow)"/>
+
+  <!-- High-Tech Medical Grid Overlay -->
+  <g opacity="0.25">
+    <path d="M100 150 H700 M100 300 H700 M100 450 H700 M100 600 H700 M100 750 H700" stroke="#38BDF8" stroke-width="0.8" stroke-dasharray="4 8"/>
+    <path d="M150 100 V800 M300 100 V800 M450 100 V800 M600 100 V800" stroke="#38BDF8" stroke-width="0.8" stroke-dasharray="4 8"/>
+  </g>
+
+  <!-- Doctor Silhouette / Medical Professional Representation -->
+  <g transform="translate(180, 220)">
+    <!-- Shoulders / Lab Coat -->
+    <path d="M40 450 C40 330 110 270 220 270 C330 270 400 330 400 450 Z" fill="#132B45" stroke="#1D4068" stroke-width="2"/>
+    <path d="M160 270 L220 370 L280 270" stroke="#2DD4BF" stroke-width="2.5" fill="#0E2338"/>
+    
+    <!-- Head / Silhouette -->
+    <circle cx="220" cy="180" r="85" fill="#1A3B5C" stroke="#2DD4BF" stroke-width="2"/>
+    
+    <!-- Aesthetic Stethoscope / Medical Collar -->
+    <path d="M160 300 C160 390 280 390 280 300" stroke="#5EEAD4" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="220" cy="390" r="16" fill="#0D9488" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Optical Skin Scanner Aim Rings -->
+    <circle cx="220" cy="180" r="130" stroke="#14B8A6" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.6"/>
+    <circle cx="220" cy="180" r="170" stroke="#0EA5E9" stroke-width="1" stroke-dasharray="8 12" opacity="0.4"/>
+  </g>
+
+  <!-- Floating Clinical KPI Card 1: Clearance Rate -->
+  <g transform="translate(60, 580)">
+    <rect width="250" height="90" rx="16" fill="#0B1C2E" fill-opacity="0.9" stroke="#14B8A6" stroke-width="1.5"/>
+    <circle cx="45" cy="45" r="24" fill="#0F766E" fill-opacity="0.3"/>
+    <path d="M37 45 L43 51 L55 39" stroke="#2DD4BF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="80" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#94A3B8" letter-spacing="1.5">CLINICAL PRECISION</text>
+    <text x="80" y="64" font-family="'Plus Jakarta Sans', sans-serif" font-size="20" font-weight="800" fill="#FFFFFF">99.4% Efficacy</text>
+  </g>
+
+  <!-- Floating Clinical KPI Card 2: Board Certified -->
+  <g transform="translate(490, 160)">
+    <rect width="250" height="90" rx="16" fill="#0B1C2E" fill-opacity="0.9" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="45" cy="45" r="24" fill="#D4AF37" fill-opacity="0.15"/>
+    <!-- Gold Star of Excellence -->
+    <path d="M45 28 L49 39 L60 39 L51 46 L54 57 L45 50 L36 57 L39 46 L30 39 L41 39 Z" fill="#FBBF24"/>
+    <text x="80" y="38" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="1.5">BOARD ACCREDITED</text>
+    <text x="80" y="64" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="800" fill="#FFFFFF">FAAD &amp; Royal College</text>
+  </g>
+</svg>

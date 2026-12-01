@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "email": "admin@fatimaclinic.com",
+      "passwordHash": "$2a$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi",
+      "name": "Dr. Parvez Shaikh (Admin)",
+      "role": "ADMIN"
+    }
+  ],
+  "clinicConfig": {
+    "name": "Fatima's General & Laser Skin Hair Clinic",
+    "doctorName": "Dr. Parvez Shaikh (MBBS)",
+    "workingDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "shifts": [
+      {
+        "name": "Morning",
+        "start": "11:30",
+        "end": "15:00"
+      },
+      {
+        "name": "Evening",
+        "start": "19:30",
+        "end": "23:30"
+      }
+    ],
+    "openingTime": "11:30",
+    "closingTime": "23:30",
+    "slotDurationMinutes": 30,
+    "consultationFee": 800,
+    "blockedDates": []
+  },
+  "appointments": [
+    {
+      "id": "apt-sample-1",
+      "bookingId": "FC-202611-1001",
+      "patientName": "Ayesha Malik",
+      "patientPhone": "+91 98111 22334",
+      "patientEmail": "ayesha@example.com",
+      "treatmentId": "laser-hair-removal",
+      "treatmentName": "Laser Hair Removal",
+      "doctorId": "dr-fatima",
+      "doctorName": "Dr. Fatima",
+      "appointmentDate": "2026-11-20",
+      "timeSlot": "11:00 AM",
+      "notes": "First time laser consultation for full face.",
+      "consultationFee": 800,
+      "status": "CONFIRMED",
+      "paymentStatus": "SUCCESS",
+      "razorpayOrderId": "order_mock_1001",
+      "razorpayPaymentId": "pay_mock_1001",
+      "createdAt": "2026-11-16T11:10:27.935Z"
+    },
+    {
+      "id": "apt-sample-2",
+      "bookingId": "FC-202611-1002",
+      "patientName": "Rohit Malhotra",
+      "patientPhone": "+91 98222 33445",
+      "patientEmail": "rohit@example.com",
+      "treatmentId": "skin-treatments",
+      "treatmentName": "Clinical Skin & Acne Treatments",
+      "doctorId": "dr-fatima",
+      "doctorName": "Dr. Fatima",
+      "appointmentDate": "2026-11-20",
+      "timeSlot": "03:30 PM",
+      "notes": "Severe breakout flare-up on forehead.",
+      "consultationFee": 800,
+      "status": "CONFIRMED",
+      "paymentStatus": "SUCCESS",
+      "razorpayOrderId": "order_mock_1002",
+      "razorpayPaymentId": "pay_mock_1002",
+      "createdAt": "2026-11-16T11:10:27.944Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-sample-1",
+      "appointmentId": "apt-sample-1",
+      "amount": 800,
+      "currency": "INR",
+      "razorpayOrderId": "order_mock_1001",
+      "razorpayPaymentId": "pay_mock_1001",
+      "status": "SUCCESS",
+      "createdAt": "2026-11-16T11:10:27.944Z"
+    }
+  ]
+}

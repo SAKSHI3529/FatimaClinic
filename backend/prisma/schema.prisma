@@ -1,0 +1,124 @@
+// Prisma Schema for Fatima Clinic Website & Appointment System
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum AppointmentStatus {
+  PENDING_PAYMENT
+  CONFIRMED
+  COMPLETED
+  CANCELLED
+  RESCHEDULED
+}
+
+enum PaymentStatus {
+  PENDING
+  SUCCESS
+  FAILED
+  REFUNDED
+}
+
+enum Role {
+  ADMIN
+  STAFF
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String
+  role      Role     @default(ADMIN)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Appointment {
+  id              String            @id @default(uuid())
+  bookingId       String            @unique // e.g. FC-202611-8492
+  patientName     String
+  patientPhone    String
+  patientEmail    String
+  treatmentId     String
+  treatmentName   String
+  doctorId        String?
+  doctorName      String?
+  appointmentDate DateTime          // YYYY-MM-DD
+  timeSlot        String            // e.g. "10:30 AM"
+  notes           String?
+  consultationFee Float             @default(800.0)
+  status          AppointmentStatus @default(PENDING_PAYMENT)
+  paymentStatus   PaymentStatus     @default(PENDING)
+  razorpayOrderId String?           @unique
+  razorpayPaymentId String?         @unique
+  slotExpiresAt   DateTime?         // 15-minute hold lock
+  createdAt       DateTime          @default(now())
+  updatedAt       DateTime          @updatedAt
+
+  payments        Payment[]
+}
+
+model Payment {
+  id                String        @id @default(uuid())
+  appointmentId     String
+  appointment       Appointment   @relation(fields: [appointmentId], references: [id])
+  amount            Float
+  currency          String        @default("INR")
+  razorpayOrderId   String
+  razorpayPaymentId String?
+  razorpaySignature String?
+  status            PaymentStatus @default(PENDING)
+  rawWebhookData    String?
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+}
+
+model Treatment {
+  id                  String   @id @default(uuid())
+  slug                String   @unique
+  name                String
+  category            String
+  shortDesc           String
+  fullDesc            String
+  heroImage           String
+  duration            String
+  downtime            String
+  sessionsRecommended String
+  priceRange          String
+  benefits            String[] // Array of bullet points
+  suitability         String
+  isActive            Boolean  @default(true)
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+}
+
+model Product {
+  id             String   @id @default(uuid())
+  slug           String   @unique
+  name           String
+  category       String
+  price          Float
+  size           String
+  image          String
+  shortDesc      String
+  description    String
+  keyIngredients String[]
+  howToUse       String
+  inStock        Boolean  @default(true)
+  isActive       Boolean  @default(true)
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+}
+
+model ClinicConfig {
+  id               String   @id @default(uuid())
+  key              String   @unique
+  value            String   // JSON stringified configuration
+  updatedAt        DateTime @updatedAt
+}

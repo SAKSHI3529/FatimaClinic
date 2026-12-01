@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 650" fill="none">
+  <defs>
+    <linearGradient id="docBg" x1="0" y1="0" x2="500" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A192F"/>
+      <stop offset="0.6" stop-color="#0F253E"/>
+      <stop offset="1" stop-color="#071526"/>
+    </linearGradient>
+    <linearGradient id="docCoat" x1="150" y1="350" x2="350" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="500" height="650" rx="24" fill="url(#docBg)"/>
+  
+  <!-- Subtle Medical Ambient Halo -->
+  <circle cx="250" cy="250" r="180" fill="#0D9488" fill-opacity="0.15"/>
+  <circle cx="250" cy="250" r="140" stroke="#14B8A6" stroke-width="1.5" stroke-dasharray="4 6" opacity="0.4"/>
+
+  <!-- Doctor Silhouette -->
+  <!-- White Lab Coat / Tailored Medical Suit -->
+  <path d="M120 650 C120 460 170 380 250 380 C330 380 380 460 380 650 Z" fill="url(#docCoat)"/>
+  
+  <!-- Navy Inner Scrub -->
+  <polygon points="215,380 250,470 285,380" fill="#0A192F"/>
+  <!-- Teal Lapel Trim -->
+  <path d="M185 380 L230 520 L250 520 L270 520 L315 380" stroke="#0D9488" stroke-width="3" fill="none"/>
+  
+  <!-- Head & Hair Silhouette -->
+  <ellipse cx="250" cy="240" rx="75" ry="90" fill="#203E60"/>
+  <ellipse cx="250" cy="235" rx="60" ry="70" fill="#335882"/>
+  <circle cx="250" cy="240" r="50" fill="#E2E8F0" opacity="0.1"/>
+  
+  <!-- Stethoscope Details -->
+  <path d="M210 400 C210 500 290 500 290 400" stroke="#0D9488" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="250" cy="500" r="14" fill="#0A192F" stroke="#14B8A6" stroke-width="3"/>
+  <circle cx="250" cy="500" r="6" fill="#FBBF24"/>
+
+  <!-- Name Badge on Lab Coat -->
+  <rect x="280" y="440" width="80" height="30" rx="4" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1"/>
+  <text x="290" y="458" font-family="'Plus Jakarta Sans', sans-serif" font-size="9" font-weight="700" fill="#0F172A">DR. FATIMA</text>
+
+  <!-- Floating Harvard / Board Credentials Tag -->
+  <g transform="translate(40, 530)">
+    <rect width="220" height="65" rx="12" fill="#0B1C2E" fill-opacity="0.9" stroke="#14B8A6" stroke-width="1.5"/>
+    <text x="20" y="28" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#5EEAD4" letter-spacing="1">CHIEF DERMATOLOGIST</text>
+    <text x="20" y="48" font-family="'Playfair Display', serif" font-size="15" font-weight="700" fill="#FFFFFF">Dr. Fatima Al-Mansoor</text>
+  </g>
+</svg>

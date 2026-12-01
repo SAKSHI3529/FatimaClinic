@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-navy: #0B2D58;
+  --color-brand-navy-dark: #071C38;
+  --color-brand-navy-light: #16437E;
+  
+  --color-brand-teal: #0FA58C;
+  --color-brand-teal-dark: #0B806C;
+  --color-brand-teal-light: #15C2A5;
+  
+  --color-brand-aqua: #A7E7DD;
+  --color-brand-aqua-light: #E2F8F5;
+  --color-brand-bg: #F3FAFA;
+  
+  --color-brand-gray: #667085;
+  --color-brand-gray-dark: #344054;
+  --color-brand-gray-light: #98A2B3;
+  --color-brand-border: #E4E7EC;
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Poppins", "Montserrat", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-ui: "Montserrat", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-gray);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    color: var(--color-brand-navy);
+    font-weight: 700;
+  }
+}
+
+/* Glassmorphism and specialized clinical cards */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(167, 231, 221, 0.35);
+}
+
+.clinical-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(167, 231, 221, 0.4);
+  border-radius: 1rem;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.clinical-card:hover {
+  transform: translateY(-4px);
+  border-color: #0FA58C;
+  box-shadow: 0 16px 30px -8px rgba(11, 45, 88, 0.08), 0 0 15px rgba(15, 165, 140, 0.12);
+}
+
+/* Buttons */
+.btn-teal {
+  background: linear-gradient(135deg, #0FA58C 0%, #0B806C 100%);
+  color: #FFFFFF;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 14px rgba(15, 165, 140, 0.28);
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-teal:hover {
+  background: linear-gradient(135deg, #15C2A5 0%, #0FA58C 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 165, 140, 0.38);
+}
+
+.btn-navy {
+  background: linear-gradient(135deg, #0B2D58 0%, #071C38 100%);
+  color: #FFFFFF;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 14px rgba(11, 45, 88, 0.25);
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-navy:hover {
+  background: linear-gradient(135deg, #16437E 0%, #0B2D58 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(11, 45, 88, 0.35);
+}
+
+.btn-outline-navy {
+  background: #FFFFFF;
+  color: #0B2D58;
+  border: 1.5px solid #0B2D58;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  transition: all 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.btn-outline-navy:hover {
+  background: #F3FAFA;
+  border-color: #0FA58C;
+  color: #0FA58C;
+  transform: translateY(-2px);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F3FAFA;
+}
+::-webkit-scrollbar-thumb {
+  background: #A7E7DD;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0FA58C;
+}

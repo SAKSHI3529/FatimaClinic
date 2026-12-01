@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bgGradL" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0A192F"/>
+      <stop offset="1" stop-color="#0F2847"/>
+    </linearGradient>
+    <linearGradient id="laserBeam" x1="100" y1="50" x2="450" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#0D9488" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="20" fill="url(#bgGradL)"/>
+  
+  <!-- Subtle Grid -->
+  <path d="M50 75 H550 M50 150 H550 M50 225 H550 M50 300 H550 M50 375 H550" stroke="#1E3A5F" stroke-width="0.7" stroke-dasharray="3 6"/>
+  <path d="M120 40 V410 M240 40 V410 M360 40 V410 M480 40 V410" stroke="#1E3A5F" stroke-width="0.7" stroke-dasharray="3 6"/>
+  
+  <!-- Laser Handpiece Emulation -->
+  <g transform="translate(140, 80) rotate(35)">
+    <rect width="180" height="50" rx="12" fill="#1E293B" stroke="#0D9488" stroke-width="2"/>
+    <rect x="180" y="15" width="40" height="20" rx="4" fill="#334155"/>
+    <circle cx="230" cy="25" r="8" fill="#14B8A6"/>
+  </g>
+
+  <!-- Focused Laser Ray / Target Spot -->
+  <circle cx="360" cy="270" r="45" fill="#14B8A6" fill-opacity="0.25"/>
+  <circle cx="360" cy="270" r="25" fill="#2DD4BF" fill-opacity="0.45"/>
+  <circle cx="360" cy="270" r="10" fill="#FFFFFF"/>
+  
+  <!-- Precision Target Rings -->
+  <circle cx="360" cy="270" r="70" stroke="#2DD4BF" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="360" cy="270" r="100" stroke="#0EA5E9" stroke-width="1" stroke-dasharray="8 8" opacity="0.6"/>
+
+  <!-- Skin Layer Cross Section Representation -->
+  <path d="M80 340 C180 330 280 345 380 335 C480 325 530 340 550 335 L550 420 L80 420 Z" fill="#162E4A" opacity="0.9"/>
+  <path d="M80 370 C200 365 320 375 420 368 C490 362 530 370 550 368 L550 420 L80 420 Z" fill="#0F2137"/>
+  
+  <!-- Treatment Badge -->
+  <rect x="40" y="40" width="160" height="34" rx="8" fill="#0D9488" fill-opacity="0.25" stroke="#14B8A6" stroke-width="1"/>
+  <text x="52" y="62" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#2DD4BF" letter-spacing="1">FRACTIONAL CO2</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="beforeSkin" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FCD34D" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#F87171" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <!-- Base Skin Tone with inflammation/erythema -->
+  <rect width="600" height="450" fill="#E8B49B"/>
+  <rect width="600" height="450" fill="url(#beforeSkin)"/>
+
+  <!-- Skin Texture & Blemishes/Acne Scars -->
+  <g opacity="0.75">
+    <!-- Active Papules / Pustules -->
+    <circle cx="220" cy="180" r="14" fill="#DC2626" opacity="0.7"/>
+    <circle cx="220" cy="180" r="7" fill="#FEE2E2"/>
+    <circle cx="280" cy="150" r="18" fill="#DC2626" opacity="0.6"/>
+    <circle cx="280" cy="150" r="9" fill="#FEE2E2"/>
+    <circle cx="340" cy="220" r="16" fill="#B91C1C" opacity="0.65"/>
+    <circle cx="340" cy="220" r="6" fill="#FEE2E2"/>
+    
+    <!-- Acne scarring and erythema patches -->
+    <circle cx="180" cy="240" r="12" fill="#991B1B" opacity="0.5"/>
+    <circle cx="250" cy="270" r="15" fill="#991B1B" opacity="0.55"/>
+    <circle cx="380" cy="170" r="11" fill="#DC2626" opacity="0.5"/>
+    <circle cx="310" cy="300" r="14" fill="#991B1B" opacity="0.45"/>
+    <circle cx="210" cy="310" r="9" fill="#B91C1C" opacity="0.5"/>
+    
+    <!-- Rosacea flushing zone -->
+    <ellipse cx="270" cy="210" rx="140" ry="90" fill="#EF4444" opacity="0.25"/>
+  </g>
+
+  <!-- Clinical Watermark Label -->
+  <rect x="30" y="30" width="140" height="34" rx="6" fill="#0F172A" fill-opacity="0.8"/>
+  <text x="44" y="52" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="700" fill="#EF4444" letter-spacing="1.5">BEFORE</text>
+  <text x="40" y="420" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#475569">Severe Inflammatory Acne &amp; Erythema</text>
+</svg>
